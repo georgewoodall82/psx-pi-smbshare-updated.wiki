@@ -24,3 +24,5 @@ Ensure that the following options are set:
 
 3. Go back, goto the section "Settings" and set "ETH Device Start Mode" to "Auto"
 4. Save Config
+
+If you get a 300 error, ensure that you are running a [recent release of Open Playstation Loader](https://github.com/ps2homebrew/Open-PS2-Loader/releases)
