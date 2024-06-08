@@ -1,3 +1,5 @@
-Welcome to the psx-pi-smbshare wiki!
+psx-pi-smbshare is a collection of shell scripts for the Raspberry Pi. It can run a [Samba](https://en.wikipedia.org/wiki/Samba_(software)) share, a pi-compatible build of [ps3netsrv](https://github.com/dirkvdb/ps3netsrv--), and can reconfigure the ethernet port to act as a router. This gives low-latency, direct access to the Samba service through an ethernet cable connection between a PS2/PS3 and Raspberry Pi.
 
-Here, you will learn how to setup psx-pi-smbshare on any Raspberry Pi
+An [XLink Kai](http://www.teamxlink.co.uk/) client is also included and accessible on the device at http://<PI_IP_ADDRESS>:34522/. This allows for multi-player gaming over extended LAN. The service is possible to use on a variety of devices including PS2, PS3, PS4, PSP, Xbox, Xbox 360, Xbox One, Gamecube, Switch, Wii, and Wii U. Just connect an ethernet cable to your game console and access the XLink Kai Service over Wi-Fi with a smart phone, tablet, or computer.
+
+![Visual of how it works](https://user-images.githubusercontent.com/2018336/102703167-08004c00-4231-11eb-931d-3046ccd117ac.png)
