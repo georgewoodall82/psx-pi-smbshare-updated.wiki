@@ -1,7 +1,8 @@
+# Setup Open PS2 Loader
 ## Requirements
 * Playstation 2 running a [recent release of Open Playstation Loader](https://github.com/ps2homebrew/Open-PS2-Loader/releases)
 
-## Setup OPL
+## Setup
 1. Connect the Raspberry Pi directly to the PS2 using an Ethernet cable
 2. Boot Open Playstation Loader and select "Settings" => "Network Config".
 Ensure that the following options are set:
