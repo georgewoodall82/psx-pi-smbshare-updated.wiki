@@ -1,8 +1,8 @@
-## MultiMAN Setup
-### Requirements
+# MultiMAN Setup
+## Requirements
 * Playstation 3 running a [recent release of MultiMAN](http://store.brewology.com/ahomebrew.php?brewid=24)
 
-### Setup
+## Setup
 1. Connect the pi ethernet port into the ethernet port of the PS3
 
 2. In the PS3 XMB select "Settings" => "Network Settings" => "Internet Connection Settings" and configure to connect using the ethernet connection as follows:
