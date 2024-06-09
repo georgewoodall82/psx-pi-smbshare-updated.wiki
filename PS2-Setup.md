@@ -28,4 +28,4 @@ The image shows 8.8.8.8 as the DNS server, however 1.1.1.1 is recommended
 4. Save Config
 5. Restart OPL
 
-> If you get a 300 error, ensure that you are running a [recent release of Open Playstation Loader](https://github.com/ps2homebrew/Open-PS2-Loader/releases)
+**If you get a 300 error, ensure that you are running a [recent release of Open Playstation Loader](https://github.com/ps2homebrew/Open-PS2-Loader/releases)**
