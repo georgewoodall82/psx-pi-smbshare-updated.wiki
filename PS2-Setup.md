@@ -20,6 +20,8 @@ Ensure that the following options are set:
      Share = share
      Password = <not set>
 ```
+> The image shows 8.8.8.8 as the DNS server, however 1.1.1.1 is recommended
+
 ![Image of the options](https://github.com/georgewoodall82/psx-pi-smbshare-updated/raw/main/Assets/PS2-OPL-settings.png)
 
 3. Go back, goto the section "Settings" and set "ETH Device Start Mode" to "Auto"
