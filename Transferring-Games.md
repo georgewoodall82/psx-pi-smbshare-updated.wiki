@@ -10,4 +10,6 @@ psx-pi-smbshare also supports placing games on a USB
 
 The USB can be in many formats, including `ntfs`, `fat32`, `exfat`, `btrfs` but i recommend `exfat` the most.
 
-And then, just move the games across to the correct folders (`DVD`, `CD` folders are for PS2 games)
+Just move the games across to the correct folders (`DVD`, `CD` folders are for PS2 games) and plug it in.
+
+You can unplug the USB at any time while everything is running, and change it to another USB. Just press refresh in OPL.
