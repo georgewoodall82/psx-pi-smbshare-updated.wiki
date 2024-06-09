@@ -1,0 +1,1 @@
+You can access the XLink Kai server through http://<PI_IP_ADDRESS>:34522/
